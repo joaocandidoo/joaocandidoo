@@ -49,8 +49,8 @@ Graduando em Ciência da Computação pela Universidade Católica de Brasília (
 ### Estatísticas do GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=joaocandidoo&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="Estatísticas do GitHub de João Cândido" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocandidoo&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Linguagens mais usadas por João Cândido" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joaocandidoo&theme=github_dark" alt="Estatísticas do GitHub de João Cândido" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joaocandidoo&theme=github_dark" alt="Linguagens mais usadas por João Cândido" />
 </p>
 
 ---
@@ -59,5 +59,5 @@ Graduando em Ciência da Computação pela Universidade Católica de Brasília (
 
 Aberto a conexões técnicas, trocas sobre engenharia de software e oportunidades de estágio ou posição júnior.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO-LINKEDIN)
-[![Email](https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:SEU-EMAIL@DOMINIO.COM)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-candidoo)
+[![Email](https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gegedf50@gmail.com)
